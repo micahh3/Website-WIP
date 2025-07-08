@@ -1,0 +1,106 @@
+body {
+  margin: 1rem;
+  font-family: sans-serif;
+  line-height: 1.25;
+/*   background-color: #219ebc; */
+  background-image: url("https://cdn.glitch.global/7fc01066-b61f-45ee-a09d-126e4a2bbede/_%20(1)%20copy.jpeg?v=1750292686369");
+  background-repeat: repeat 2;
+  background-size: 100% 100%;
+}
+
+h1 {
+  color: #ffb703;
+  text-align: center;
+  padding: 30px;
+  margin: 10px;
+}
+
+.websitename{
+  font-size:40px;
+  color: pink;
+  text-align: center;
+  padding: 30px;
+  margin: 10px;
+}
+
+.aboutmet{
+  font-size:34px;
+}
+
+.aboutmec{
+  font-size:20px;
+  background-color:#062e40;
+  color:#74c5e8; 
+}
+
+h2 {
+  color: #ffb703;
+}
+
+h3 {
+  color: #ffb703;
+}
+
+p {
+  color:#74c5e8; 
+}
+
+img {
+  height: 100px;
+}
+
+.top8{
+  color:#9ce884;
+}
+
+.domo {
+  margin-left: 100px;
+}
+
+.foot {
+  text-align: center;
+  color: #69ebfa;
+}
+
+a {
+  color: #06031f;
+}
+
+.title {
+  color: #ffabf1;
+  text-align: left;
+}
+
+.TTC {
+  height: 400px;
+  width: 350px;
+}
+
+.AWC {
+  height: 350px;
+  width: 350px;
+}
+
+.SG {
+  height: 350px;
+  width: 350px;
+}
+.FM {
+  height: 350px;
+  width: 400px;
+}
+
+.AB {
+  height: 350px;
+  width: 400px;
+}
+
+.TFP {
+  height: 550px;
+  width: 400px;
+}
+
+.TF {
+  height: 400px;
+  width: 400px;
+}
